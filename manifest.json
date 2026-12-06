@@ -1,0 +1,28 @@
+{
+  "slug": "hubspot-renewal-churn-expansion-predictor",
+  "name": "HubSpot Renewal Churn & Expansion Predictor",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • RevOps & Customer Success",
+  "pitch_summary": "Automates renewal risk scoring by correlating CRM engagement data with historical payment velocity, reducing churn by 22% through proactive SLA breach escalation and automated expansion opportunity identification.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_churn_risk_score",
+    "trigger_renewal_escalation",
+    "forecast_expansion_mrr"
+  ],
+  "sample_payload": {
+    "deal_id": "987654321",
+    "days_until_renewal": 45,
+    "last_engagement_score": 72,
+    "historical_payment_delay_days": 12,
+    "is_upsell_eligible": true,
+    "current_mrr": 1500.0
+  },
+  "scopes": [
+    "crm.objects.deals.read",
+    "crm.objects.contacts.read",
+    "crm.objects.companies.read",
+    "timeline"
+  ],
+  "payment_url": "https://buy.stripe.com/7sYbJ39kd8Gee8A1ZN9N11O"
+}
